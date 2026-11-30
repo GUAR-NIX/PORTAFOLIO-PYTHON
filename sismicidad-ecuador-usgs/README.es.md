@@ -209,7 +209,7 @@ sismicidad-ecuador-usgs/
 │   ├── analisis.py · graficos.py · pipeline.py
 ├── app/streamlit_app.py
 ├── notebooks/                  ← 01–05, ejecutados
-├── data/procesados/            ← catálogos limpios en Parquet (5 MB, versionados)
+├── data/procesados/            ← catálogos limpios en Parquet (5 MB, en el Release `artifacts-v1`)
 ├── data/muestra/               ← sismos de 2016–2017 para pruebas
 ├── reports/                    ← resultados.json, CSV, figures/, app/
 └── tests/                      ← 38 pruebas; tests/grabadas/ = respuestas reales de la API

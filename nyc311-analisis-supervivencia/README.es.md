@@ -270,7 +270,7 @@ pytest -q                         # pruebas (no usan red)
 streamlit run app/streamlit_app.py
 ```
 
-La app solo lee archivos versionados de `reports/tablas/`, así que funciona sin descargar los datos.
+La app solo lee `reports/tablas/` (las curvas de Kaplan-Meier se bajan con `python ../scripts/artifacts.py fetch --project nyc311-analisis-supervivencia`), así que funciona sin descargar los datos crudos.
 
 ## 7. Estructura
 

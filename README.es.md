@@ -23,8 +23,12 @@ Cada carpeta es un proyecto independiente, con su propio README (resultados prim
 
 ```bash
 git clone https://github.com/GUAR-NIX/portafolio-python.git
-cd portafolio-python/<proyecto>
+cd portafolio-python
+python scripts/artifacts.py fetch --project <proyecto>   # modelos entrenados y tablas procesadas, con SHA-256 verificado
+cd <proyecto>
 ```
+
+Los modelos entrenados y las tablas procesadas no se guardan en Git: son adjuntos del [Release `artifacts-v1`](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON/releases/tag/artifacts-v1), listados con su tamaño y SHA-256 en [`artifacts.json`](artifacts.json).
 
 Dentro de cada proyecto, sigue la sección «Cómo reproducir» de su README y `docs/GUIA_PASO_A_PASO.md`.
 

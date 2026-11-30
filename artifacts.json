@@ -1,0 +1,41 @@
+{
+  "repository": "GUAR-NIX/PORTAFOLIO-PYTHON",
+  "release": "artifacts-v1",
+  "files": [
+    {
+      "path": "clima-ecuador-45-anios/data/procesados/anomalias_mensuales.parquet",
+      "size": 549134,
+      "sha256": "22600a253a506a50c7ee5dc43be94d2814656da192910e4ac81fa3d7baa5baf3"
+    },
+    {
+      "path": "clima-ecuador-45-anios/data/procesados/era5_diario.parquet",
+      "size": 8458520,
+      "sha256": "41a37dcb6a660dee795e3d78541a3f4a4d555350aced6f61dcaba3ef316e19e1"
+    },
+    {
+      "path": "clima-ecuador-45-anios/data/procesados/era5_mensual.parquet",
+      "size": 546442,
+      "sha256": "02b4e6faa876b9ed5a7d142c8e233d0a5039d6b9f9cd45f445bf32a291c6df81"
+    },
+    {
+      "path": "clima-ecuador-45-anios/data/procesados/ghcn_diario.parquet",
+      "size": 123900,
+      "sha256": "b58bd23a6b4cca6cf540cd928609c03040d581f0adba9d56f0ca448031373a06"
+    },
+    {
+      "path": "nyc311-analisis-supervivencia/reports/tablas/curvas_km.parquet",
+      "size": 1482615,
+      "sha256": "ca1465d4e1680b9fc6781753e29d4d8060ca32f4fdd148187e696fd0d71d051a"
+    },
+    {
+      "path": "sismicidad-ecuador-usgs/data/procesados/catalogo_cinturon_m5.parquet",
+      "size": 4981379,
+      "sha256": "c9794b3405b2681c47f39330da60eb9492967c6fb433065e169387f45f84d712"
+    },
+    {
+      "path": "sismicidad-ecuador-usgs/data/procesados/catalogo_ecuador.parquet",
+      "size": 204101,
+      "sha256": "c07f22d731ae0ed6c678890ca75b5ba73c137a8e152b8fc396abcd3a4f7d8d5a"
+    }
+  ]
+}

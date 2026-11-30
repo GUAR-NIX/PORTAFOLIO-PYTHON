@@ -203,7 +203,7 @@ pip install -e .
 python descargar_datos.py                          # ERA5, ONI, Niño 1+2, GHCN, provincias (20–40 min, reanudable)
 python -m clima_ecuador.pipeline --sin-descarga    # series, análisis, 18 figuras y resultados.json (~50 s)
 pytest                                             # 42 pruebas
-streamlit run app/streamlit_app.py                 # funciona con las tablas versionadas, sin descargar nada
+streamlit run app/streamlit_app.py                 # tras `python ../scripts/artifacts.py fetch --project clima-ecuador-45-anios`
 ```
 
 ## 📁 Estructura
@@ -225,7 +225,7 @@ streamlit run app/streamlit_app.py                 # funciona con las tablas ver
 ├── notebooks/                  6 notebooks ejecutados
 ├── app/streamlit_app.py        explorador por ciudad
 ├── tests/                      42 pruebas (contraste con pymannkendall, datos sintéticos, datos reales, app)
-├── data/procesados/            tablas diarias, mensuales e índices (versionadas, 9,6 MB)
+├── data/procesados/            tablas diarias, mensuales e índices (9,6 MB, en el Release `artifacts-v1`)
 └── reports/                    figuras, capturas, 28 CSV y resultados.json
 ```
 

@@ -1,7 +1,8 @@
 name: CI
 
 # Lint, documentation links and the test suite of the six projects.
-# No dataset is downloaded: tests use the small samples and fixtures versioned in the repository.
+# Raw datasets are not downloaded: tests use the small samples versioned in the repository. Trained models and
+# processed tables come from the artifacts-v1 release (scripts/artifacts.py checks each SHA-256).
 on:
   push:
     branches: [main, "feat/**"]
@@ -64,5 +65,7 @@ jobs:
         run: |
           grep -vE '^(jupyter|nbconvert)' requirements.txt > "$RUNNER_TEMP/requirements-ci.txt"
           pip install --disable-pip-version-check -r "$RUNNER_TEMP/requirements-ci.txt" pytest
+      - name: Download release artifacts (models and processed tables)
+        run: python ../scripts/artifacts.py fetch --project ${{ matrix.project }}
       - name: Tests
         run: python -m pytest -q -rs
