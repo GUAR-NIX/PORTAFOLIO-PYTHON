@@ -1,4 +1,4 @@
-🇪🇸 **Español** · 🇺🇸 [English (summary)](README.md)
+🇪🇸 **Español** · 🇺🇸 [English](README.md)
 
 # Delitos en Chicago 2001–{{anio_completo}}: dónde se concentran, cómo cambiaron y cuánto se puede anticipar
 

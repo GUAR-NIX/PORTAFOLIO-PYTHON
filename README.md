@@ -22,7 +22,7 @@ Six analyses of public data with automated tests and uncertainty estimates.
 | **Validation against an official source** | [Labor market](mercado-laboral-ecuador-enemdu/README.md) |
 | **Large data on one machine** | [Crime in Chicago](delitos-chicago-analisis-espacial/README.md): DuckDB and Parquet |
 | **How it is checked** | [CI workflow](.github/workflows/ci.yml): Ruff, Markdown links and the tests of the six projects |
-| **Design and decisions** | The full README of each project (Spanish) has the architecture, limits and reproduction commands |
+| **Design and decisions** | The README of each project (English and Spanish) has the architecture, limits and reproduction commands |
 
 ## How results were measured
 
@@ -42,7 +42,8 @@ cd <project>
 Trained models and processed tables are not stored in Git: they are assets of the [`artifacts-v1` release](https://github.com/GUAR-NIX/PORTAFOLIO-PYTHON/releases/tag/artifacts-v1), listed with their size and SHA-256 in [`artifacts.json`](artifacts.json).
 
 Each project has its own README, tests and `docs/GUIA_PASO_A_PASO.md` (Spanish). Raw data are not versioned: a script gets them from
-the official source. The English page of each project is a summary; the full documentation is in Spanish.
+the official source. Each project README is available in full in English (`README.md`) and Spanish (`README.es.md`); the step-by-step
+guides are in Spanish.
 See [CONTRIBUTING.md](CONTRIBUTING.md) to run the checks.
 
 ## Author
